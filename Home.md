@@ -10,7 +10,7 @@ The LCD display must be previously initialized. This library uses LiquidCrystal 
 :movie_camera: [Video on Youtube](https://youtu.be/3SRARTk7fZY)
 
 # Example
-:information_source: Refer to full example: [examples/Timer/Timer.ino](https://github.com/wloche/LcdProgressBar/blob/master/examples/Timer/Timer.ino), Breadboard and electronic [schema here](Electric-schemas).
+:information_source: Refer to full example: [examples/Timer/Timer.ino](https://github.com/wloche/LcdProgressBar/blob/master/examples/Timer/Timer.ino), Breadboard and electronic [schema here](LcdProgressBar-Electronic-schemas).
 
 [[schema here|Electric-schemas]]
 
