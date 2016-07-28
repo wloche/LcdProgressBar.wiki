@@ -5,7 +5,7 @@ The LCD display must be previously initialized. This library uses LiquedCrystal 
 
 # Expected result
 ![LcdProgressBar Demo](https://github.com/wloche/LcdProgressBar/blob/master/extras/LcdProgressBar-2s.gif)
-[https://youtu.be/3SRARTk7fZY](Video on Youtube)
+[Video on Youtube](https://youtu.be/3SRARTk7fZY)
 
 # Example
 Refer to full example: [examples/Timer/Timer.ino](https://github.com/wloche/LcdProgressBar/blob/master/examples/Timer/Timer.ino). What you need is extracted bellow:
