@@ -1,3 +1,5 @@
+:information_source: Copy of [Arduino Wiki LcdProgressBar page](https://create.arduino.cc/projecthub/wloche/lcdprogressbar-ea8e17)
+
 # What is LcdProgressBar?
 LcdProgressBar is an Arduino library for displaying a progress bar in LCD display.
 
